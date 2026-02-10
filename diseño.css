@@ -1,0 +1,67 @@
+body {
+  font-family: Arial;
+  background:#0f172a;
+  color:white;
+  display:flex;
+  justify-content:center;
+  padding:30px;
+}
+
+.app {
+  max-width:700px;
+  width:100%;
+}
+
+.controls {
+  display:flex;
+  gap:10px;
+  margin-bottom:15px;
+}
+
+select, button, textarea {
+  padding:8px;
+  border-radius:6px;
+  border:none;
+}
+
+textarea {
+  width:100%;
+  height:120px;
+  margin-top:15px;
+  font-size:16px;
+}
+
+.pasaje {
+  background:#020617;
+  padding:15px;
+  border-radius:8px;
+  line-height:1.6;
+  min-height:80px;
+}
+
+.correct { color:#22c55e; }
+.error { color:#ef4444; text-decoration:underline; }
+.cursor { background:white; color:black; }
+
+.stats {
+  display:flex;
+  gap:20px;
+  margin-top:10px;
+}
+
+#msg {
+  margin-top:15px;
+  font-weight:bold;
+}
+
+.confetti {
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:yellow;
+  animation:fall 1s linear forwards;
+}
+
+@keyframes fall {
+  to { transform:translateY(300px); opacity:0; }
+}

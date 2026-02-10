@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Test de Mecanografía</title>
+<link rel="stylesheet" href="diseño.css">
+</head>
+<body>
+
+<div class="app">
+  <h2>Prueba de Velocidad</h2>
+
+  <div class="controls">
+    <select id="nivel">
+      <option value="facil">Fácil</option>
+      <option value="medio">Medio</option>
+      <option value="dificil">Difícil</option>
+    </select>
+
+    <select id="modo">
+      <option value="tiempo">Temporizado (60s)</option>
+      <option value="pasaje">Modo Pasaje</option>
+    </select>
+
+    <button id="start">Iniciar</button>
+    <button id="reset">Reiniciar</button>
+  </div>
+
+  <div id="pasaje" class="pasaje"></div>
+
+  <textarea id="input" placeholder="Empieza a escribir..."></textarea>
+
+  <div class="stats">
+    <span>Tiempo: <b id="tiempo">0</b>s</span>
+    <span>PPM: <b id="ppm">0</b></span>
+    <span>Precisión: <b id="acc">100</b>%</span>
+  </div>
+
+  <div id="msg"></div>
+  <div id="confetti"></div>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
